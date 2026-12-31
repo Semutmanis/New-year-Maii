@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <radialGradient id="b" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#f7dfe3"/>
+      <stop offset=".5" stop-color="#e2a9b4"/>
+      <stop offset="1" stop-color="#b9707f"/>
+    </radialGradient>
+    <filter id="wc"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .25  0 0 0 0 .32  0 0 0 .5 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <path id="arcTop" d="M70 150 A80 80 0 0 1 230 150"/>
+    <path id="arcBot" d="M62 150 A88 88 0 0 0 238 150"/>
+  </defs>
+  <circle cx="150" cy="150" r="142" fill="#fff"/>
+  <circle cx="150" cy="150" r="130" fill="url(#b)"/>
+  <circle cx="150" cy="150" r="130" filter="url(#wc)" opacity=".55"/>
+  <g fill="#7e3546">
+    <g id="hearts">
+      <path d="M150 28 c-3-5-11-3-9 3 c1 4 9 9 9 9 s8-5 9-9 c2-6-6-8-9-3z"/>
+    </g>
+    <use href="#hearts" transform="rotate(30 150 150)"/><use href="#hearts" transform="rotate(60 150 150)"/>
+    <use href="#hearts" transform="rotate(90 150 150)"/><use href="#hearts" transform="rotate(270 150 150)"/>
+    <use href="#hearts" transform="rotate(300 150 150)"/><use href="#hearts" transform="rotate(330 150 150)"/>
+  </g>
+  <circle cx="150" cy="150" r="62" fill="#fbf1ec" stroke="#b9707f" stroke-width="3"/>
+  <text x="150" y="183" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#a3485b">8</text>
+  <text font-family="Georgia, serif" font-size="25" font-weight="700" fill="#5a2532" letter-spacing="2"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">LOVERS CLUB</textPath></text>
+  <text font-family="Georgia, serif" font-style="italic" font-size="15" fill="#5a2532" letter-spacing="1"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">Boyfriend ID · since forever</textPath></text>
+  <ellipse cx="108" cy="92" rx="26" ry="12" fill="#fff" opacity=".35" transform="rotate(-35 108 92)"/>
+</svg>

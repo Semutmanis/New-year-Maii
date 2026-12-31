@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A letter for you 💌</title>
+  <meta name="description" content="Ada surat kecil untukmu." />
+  <link rel="icon" href="assets/envelope_closed.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ 1. AMPLOP ============ -->
+  <section id="intro" aria-label="Buka surat">
+    <button class="envelope" id="envelope" aria-label="Buka amplop">
+      <img class="env-closed" src="assets/envelope_closed.webp" alt="" />
+      <img class="env-open" src="assets/envelope_open.webp" alt="" />
+    </button>
+    <p class="hint">tap to open</p>
+  </section>
+
+  <!-- ============ 2. BUNGA ============ -->
+  <div id="bloom" aria-hidden="true"></div>
+
+  <!-- ============ 3. HALAMAN UTAMA ============ -->
+  <main id="main">
+    <div class="board" id="board">
+      <div class="bg-script" id="bgScript"></div>
+
+      <section class="top">
+        <div class="players">
+          <!-- music player -->
+          <div class="sp reveal" id="sp">
+            <div class="sp-cover" id="spCover"></div>
+            <div class="sp-body">
+              <div class="sp-title" id="spTitle">Mystery of Love</div>
+              <div class="sp-artist" id="spArtist">Sufjan Stevens</div>
+              <div class="sp-row">
+                <span class="sp-preview">Preview</span>
+                <span class="spacer"></span>
+                <button class="sp-icon sp-add" id="spAdd" aria-label="Suka">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v10M7 12h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </button>
+                <span class="sp-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <button class="sp-play" id="spPlay" aria-label="Putar">
+                  <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+                  <svg class="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+                </button>
+              </div>
+              <div class="sp-progress"><span id="spTimeCur">0:00</span><div class="bar" id="spBar"><i id="spFill"></i></div><span id="spTimeDur">0:00</span></div>
+            </div>
+            <svg class="sp-logo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M6.2 9.3c4-1.2 8.6-.8 12 1.1M6.8 12.4c3.3-.9 7-.6 9.9 1M7.4 15.3c2.7-.7 5.5-.4 7.8.8" fill="none" stroke="#8e1a2c" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+
+          <!-- voice note -->
+          <div class="vn reveal" id="vn" role="button" tabindex="0" aria-label="Putar voice note">
+            <span class="vn-btn">
+              <svg class="i-play" viewBox="0 0 24 24"><path d="M8.5 6v12l9.5-6z" fill="currentColor"/></svg>
+              <svg class="i-pause" viewBox="0 0 24 24"><path d="M7.5 6h3.2v12H7.5zM13.3 6h3.2v12h-3.2z" fill="currentColor"/></svg>
+            </span>
+            <span class="vn-text"><b id="vnTitle">A note from Aku</b><em id="vnSub">tap to listen</em></span>
+            <span class="vn-wave" id="vnWave"></span>
+            <span class="vn-time" id="vnTime">0:15</span>
+          </div>
+        </div>
+
+        <img class="camera reveal" src="assets/camera_sticker.svg" alt="" />
+      </section>
+
+      <section class="letter-wrap">
+        <div class="lovers reveal"><img src="assets/lovers8.svg" alt="" /><img class="bow" src="assets/bow_pink.webp" alt="" /></div>
+        <img class="popcorn reveal" src="assets/popcorn.webp" alt="" />
+
+        <article class="letter reveal" id="letter">
+          <img class="pin" src="assets/pushpin.svg" alt="" />
+          <header class="letter-head"><span id="lTanggal"></span><span id="lKop"></span></header>
+          <p class="from">From: <span id="lDari"></span></p>
+          <div class="stars" id="stars"></div>
+          <p class="salam" id="lSalam"></p>
+          <div class="pesan" id="lPesan"></div>
+          <div class="closing" id="lClosing">
+            <p id="lPenutup"></p>
+            <p id="lTtd"></p>
+          </div>
+          <footer class="letter-foot">
+            <span id="lKop2"></span>
+            <span id="lCatatan"></span>
+          </footer>
+        </article>
+
+        <img class="typewriter reveal" src="assets/typewriter.webp" alt="" />
+      </section>
+
+      <p class="made">made with love ♡</p>
+    </div>
+  </main>
+
+  <div id="yt-wrap" aria-hidden="true"><div id="yt-player"></div></div>
+  <div class="scroll-cue" id="scrollCue">scroll ↓</div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
